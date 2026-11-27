@@ -1,7 +1,7 @@
 === Rundiz PostOrder ===
 Contributors: okvee
 Tags: posts, order, sort, re-arrange, sortable
-Tested up to: 7.1
+Tested up to: 7.2
 Requires at least: 4.7.0
 Requires PHP: 5.5
 Stable tag: 1.1.6
@@ -32,7 +32,7 @@ My plugins are always restore everything to its default value and cleanup. I lov
 This project is maintain by <a href="https://rundiz.com" target="author_site">Rundiz.com</a>. Feel free to rate and comments.  
 Please <a href="https://rundiz.com/en/donate" target="donate">donate</a> to support the developer.
 
-Tested up to PHP 8.5.
+Tested up to PHP 8.6.
 
 == Installation ==
 1. Upload "rundiz-postorder" folder to the "/wp-content/plugins/" directory.
